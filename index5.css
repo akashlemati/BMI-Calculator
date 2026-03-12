@@ -1,0 +1,12 @@
+* {
+  margin: 0;
+  padding: 0;
+  background-color: aquamarine;
+}
+.header {
+  background-color: blue;
+}
+.main-containe {
+  display: flex;
+  gap: 30px;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Old Age Free Bus</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background-color: #e9eff1;
+        color: #333;
+      }
+
+      header {
+        background-color: #c93c3c;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: 28px;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 10px rgba(97, 52, 52, 0.2);
+      }
+
+      .enquiry-form {
+        max-width: 400px;
+        margin: 40px auto;
+        background-color: white;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      }
+
+      .enquiry-form label {
+        display: block;
+        margin-bottom: 15px;
+        font-size: 18px;
+      }
+
+      .enquiry-form input[type="checkbox"] {
+        margin-right: 10px;
+      }
+
+      #checkStatus {
+        width: 100%;
+        border: none;
+        background-color: #44b78b;
+        color: white;
+        border-radius: 10px;
+        cursor: pointer;
+        padding: 12px 0;
+        font-size: 16px;
+        transition: background-color 0.3s ease;
+      }
+
+      #checkStatus:hover {
+        background-color: #2e8c6e;
+      }
+
+      #status {
+        margin-top: 20px;
+        font-weight: bold;
+        color: #2e8c6e;
+        text-align: center;
+      }
+
+      .main-container {
+        display: flex;
+        justify-content: center;
+        margin-top: 30px;
+      }
+
+      .main-container img {
+        max-width: 90%;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Old Age Free Bus</h1>
+    </header>
+
+    <div class="enquiry-form">
+      <label>
+        <input type="checkbox" id="seatAvailable" />
+        Is seat available?
+      </label>
+
+      <label>
+        <input type="checkbox" id="ageAbove50" />
+        Is age above 60?
+      </label>
+
+      <label>
+        <input type="checkbox" id="hasAadhar" />
+        Do you have Aadhar card?
+      </label>
+
+      <button id="checkStatus">Check Eligibility</button>
+      <p id="status"></p>
+    </div>
+
+    <div class="main-container">
+      <img src="free-bus-pass/images/bus-pass.jpeg" alt="Bus Pass" />
+    </div>
+
+    <script src="oldagebuss.js"></script>
+  </body>
+</html>
